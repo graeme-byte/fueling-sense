@@ -8,19 +8,52 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-sans: Arial, Helvetica, sans-serif;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ── Minimal (Nikola Tosic style) pages ─────────────────────────────────────
+   White page, one 700px column, Arial, black text, lowercase.
+   Colour appears only in the hero logo and as red on hover.
+   Scoped to .tosic so the app pages keep their current styling. */
+
+.tosic{position:relative;padding:0 20px;background:#fff;color:#000;font:16px/1.85 Arial,Helvetica,sans-serif}
+.tosic .page{max-width:700px;margin:0 auto;text-align:left}
+.tosic a,.tosic button{color:#000;text-decoration:none}
+.tosic a:hover,.tosic button:hover{color:#f00}
+.tosic .corner{position:absolute;top:20px;right:20px;display:flex;gap:20px;font-size:12px;text-transform:lowercase}
+.tosic .corner a,.tosic .corner button{display:block;padding:10px 0;min-height:44px;line-height:24px;background:none;border:0;font:inherit;line-height:24px;text-transform:lowercase;cursor:pointer}
+.tosic .logo{padding-top:100px;display:flex;align-items:center;gap:24px}
+.tosic .logo svg{flex:none;display:block}
+.tosic .wordmark{margin:0;font-size:40px;line-height:42px;font-weight:700;letter-spacing:-1px}
+.tosic h1,.tosic h2{font-weight:400;font-size:40px;line-height:42px;margin:40px 0;max-width:650px}
+.tosic p{margin:0 0 20px;max-width:650px}
+.tosic ul{list-style:none;margin:0 0 20px;padding:0;max-width:650px}
+.tosic b{font-weight:700}
+.tosic .hero-photo{display:block;width:100%;max-width:650px;height:auto;margin:4px 0 28px}
+.tosic .meta{font-size:12px;color:#555}
+.tosic .meta a{color:#555}
+.tosic .eyebrow{margin:100px 0 0}
+.tosic .eyebrow + h2{margin-top:6px}
+.tosic .step{margin-top:50px}
+.tosic .actions{display:flex;flex-wrap:wrap;column-gap:30px;margin:0 0 20px}
+.tosic .actions a,.tosic .pager a{padding:8px 0;text-decoration:underline}
+.tosic .pager{display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:30px;margin:50px 0 70px;max-width:650px}
+.tosic .trust{margin:0 0 10px}
+
+.site-footer{background:#fff;padding:0 20px 60px;font:12px/1.7 Arial,Helvetica,sans-serif;color:#555}
+.site-footer > div{max-width:700px;margin:0 auto;text-align:left}
+.site-footer a{color:#555;text-decoration:none;display:inline-block;padding:11px 0}
+.site-footer a:hover{color:#f00}
+
+@media(max-width:700px){
+  .tosic h1,.tosic h2,.tosic .wordmark{font-size:30px;line-height:34px}
+  .tosic .logo{padding-top:60px}
+  .tosic .logo svg{width:90px;height:90px}
+  .tosic .eyebrow{margin-top:60px}
 }
