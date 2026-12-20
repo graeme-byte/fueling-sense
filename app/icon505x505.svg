@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="505" height="505" viewBox="0 0 120 120" role="img" aria-label="fueling sense">
   <rect width="120" height="120" fill="#fff"/>
-  <polygon points="10,10 110,10 10,110" fill="#ffd600"/>
-  <polygon points="110,10 110,110 10,110" fill="#6a00ff"/>
+  <rect x="10" y="21.67" width="100" height="30" fill="#ffd600"/>
+  <rect x="10" y="68.33" width="100" height="30" fill="#6a00ff"/>
 </svg>

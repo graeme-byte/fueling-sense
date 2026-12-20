@@ -24,8 +24,8 @@ export default async function HomePage() {
         {/* Hero logo — the only colour on the page */}
         <div className="logo">
           <svg role="img" aria-label="fueling sense logo" width="120" height="120" viewBox="0 0 120 120">
-            <polygon points="0,0 120,0 0,120" fill="#ffd600" />
-            <polygon points="120,0 120,120 0,120" fill="#6a00ff" />
+            <rect x="0" y="14" width="120" height="36" fill="#ffd600" />
+            <rect x="0" y="70" width="120" height="36" fill="#6a00ff" />
           </svg>
           <p className="wordmark">fueling<br />sense</p>
         </div>
