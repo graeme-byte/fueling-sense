@@ -1,18 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Script from "next/script";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
   title: "Fueling Sense — Sports Metabolic Calculator",
@@ -28,7 +17,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+      className="antialiased"
     >
       <body className="min-h-screen flex flex-col overflow-x-hidden" suppressHydrationWarning>
         {/* Google tag (gtag.js) */}
@@ -49,15 +38,15 @@ export default function RootLayout({
           }}
         />
         {children}
-        <footer className="border-t border-gray-100 bg-gray-50 py-4 text-center text-xs text-gray-400 space-y-1">
+        <footer className="site-footer">
           <div>
-            <Link href="/support" className="hover:text-gray-600 transition">Support</Link>
+            <Link href="/support">support</Link>
             {' · '}
-            <Link href="/terms" className="hover:text-gray-600 transition">Terms</Link>
+            <Link href="/terms">terms</Link>
             {' · '}
-            <Link href="/privacy" className="hover:text-gray-600 transition">Privacy</Link>
+            <Link href="/privacy">privacy</Link>
           </div>
-          <div>Fueling Sense is operated by Stewart Sports Ltd (Company No. 07426879, UK)</div>
+          <div>fueling sense is operated by Stewart Sports Ltd (Company No. 07426879, UK)</div>
         </footer>
       </body>
     </html>
